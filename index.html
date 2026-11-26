@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Дом Морвейн — Кровь помнит</title>
+  <meta name="description" content="Семейная хроника Дома Морвейн — древний род, его наследие, тайны и утраченные владения.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient"></div>
+<header class="topbar">
+  <a class="brand" href="#home" data-route="home"><img src="assets/family-crest.jpg" alt="Герб Морвейн"><span><small>ДРЕВНИЙ ДОМ</small>МОРВЕЙН</span></a>
+  <nav id="nav"><a data-route="home" class="active">Главная</a><a data-route="family">Род</a><a data-route="chronicle">Летопись</a><a data-route="lands">Владения</a><a data-route="castle">Замок</a><a data-route="relics">Реликвии</a><a data-route="archive">Архив</a></nav>
+  <button class="archive-btn" data-route="archive"><span>♧</span> Войти в архив</button>
+  <button class="menu-toggle" aria-label="Открыть меню">☰</button>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer class="footer"><div class="footer-mark">✦</div><div class="footer-title">Дом Морвейн</div><p>Кровь помнит. Имя переживёт века.</p><div class="footer-links"><a data-route="family">Род</a><a data-route="chronicle">Летопись</a><a data-route="lands">Владения</a><a data-route="castle">Замок</a><a data-route="relics">Реликвии</a><a data-route="archive">Архив</a></div><small>© Дом Морвейн · семейная хроника</small></footer>
+<div class="toast" id="toast"></div>
+<div class="modal-backdrop" id="modal"><div class="modal"><button class="modal-close" aria-label="Закрыть">×</button><div id="modal-content"></div></div></div>
+<div class="editbar" id="editbar"><span>✎ Режим редактора</span><button id="save-edits">Сохранить</button><button id="cancel-edits">Отмена</button><button id="exit-edit">Выйти</button></div>
+<script src="script.js"></script>
+</body></html>
